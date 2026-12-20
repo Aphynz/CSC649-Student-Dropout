@@ -1,0 +1,8 @@
+Model Configuration,CV Accuracy,CV Macro F1,CV F1 Std,CV Dropout Precision,CV Dropout Recall,CV Time (s)
+Random Forest (CV-Tuned + Balanced),0.7372,0.6903,0.022,0.8149,0.7115,24.272
+Logistic Regression (CV-Tuned + Balanced),0.7126,0.6679,0.0215,0.8101,0.6807,0.389
+Random Forest (Baseline),0.7443,0.6475,0.0113,0.7823,0.7502,3.139
+Decision Tree (CV-Tuned + Balanced),0.6589,0.6226,0.015,0.7724,0.6182,0.525
+Logistic Regression (Baseline),0.7313,0.616,0.0117,0.7598,0.7484,0.156
+Decision Tree (Baseline),0.638,0.5746,0.0157,0.6661,0.6737,2.621
+Majority-Class Baseline,0.4993,0.222,0.0002,0.0,0.0,2.919
